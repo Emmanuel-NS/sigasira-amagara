@@ -1,0 +1,6 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Skin care placeholder">
+  <rect width="320" height="200" rx="24" fill="#f5faff"/>
+  <rect x="120" y="40" width="80" height="120" rx="18" fill="#fde0c8" stroke="#f15a24" stroke-width="6"/>
+  <rect x="140" y="30" width="40" height="20" rx="8" fill="#f15a24"/>
+  <text x="50%" y="170" text-anchor="middle" font-family="Segoe UI" font-weight="700" font-size="26" fill="#f15a24">Skin care</text>
+</svg>

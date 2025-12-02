@@ -1,0 +1,7 @@
+<svg width="360" height="220" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maternal wellness placeholder">
+  <rect width="360" height="220" rx="32" fill="#e9f6f0"/>
+  <path d="M40 160 Q120 120 160 140 T280 120" stroke="#f15a24" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="100" cy="110" r="22" fill="#f15a24" opacity="0.2"/>
+  <circle cx="220" cy="90" r="26" fill="#0c5c3c" opacity="0.2"/>
+  <text x="50%" y="60" text-anchor="middle" font-family="Poppins" font-size="20" font-weight="600" fill="#0c5c3c">Maternal wellness pop-up</text>
+</svg>

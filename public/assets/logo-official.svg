@@ -1,0 +1,28 @@
+<svg width="360" height="140" viewBox="0 0 360 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sigasira Amagara Ltd official logo">
+  <g transform="translate(6 8)">
+    <path d="M70 8 C30 20 6 48 14 80 C23 112 64 134 114 126" fill="none" stroke="#f15a24" stroke-width="18" stroke-linecap="round"/>
+    <path d="M34 112 C128 148 242 142 314 118" fill="none" stroke="#f15a24" stroke-width="8" stroke-linecap="round"/>
+    <g transform="translate(82 16)">
+      <path d="M12 12 H74 C84 12 92 20 93 30 L101 98 C102 108 94 116 84 116 H18 C8 116 1 108 2 98 L10 30 C11 20 20 12 30 12Z" fill="#fdd175" stroke="#f28a1b" stroke-width="3"/>
+      <path d="M42 12 L52 -4" stroke="#1f7a32" stroke-width="6" stroke-linecap="round"/>
+      <path d="M64 6 C84 16 84 38 66 50" fill="none" stroke="#1f7a32" stroke-width="5" stroke-linecap="round"/>
+      <path d="M18 40 H84 L90 86 C91 94 86 100 78 100 H24 C16 100 11 94 12 86Z" fill="#f26f1c" opacity="0.8"/>
+      <path d="M72 44 C54 58 34 64 18 64" fill="none" stroke="#ffeed1" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+      <g transform="translate(86 4)">
+        <path d="M10 4 C20 -6 40 -4 48 10 C56 24 48 38 34 42 C20 46 8 32 6 20" fill="#1c9c4f"/>
+        <path d="M50 12 C64 20 64 40 48 50" fill="none" stroke="#0f6c32" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(102 58)">
+        <ellipse cx="20" cy="20" rx="16" ry="10" fill="#c67a2f" stroke="#8d4f1a" stroke-width="2"/>
+        <ellipse cx="44" cy="16" rx="12" ry="8" fill="#dca062" stroke="#8d4f1a" stroke-width="2" transform="rotate(-16 44 16)"/>
+      </g>
+      <g transform="translate(116 6)">
+        <rect x="4" y="-4" width="18" height="18" rx="3" fill="#f4f0e9" stroke="#cbc1af"/>
+        <rect x="-10" y="8" width="18" height="18" rx="3" fill="#f4f0e9" stroke="#cbc1af"/>
+        <rect x="8" y="12" width="18" height="18" rx="3" fill="#f4f0e9" stroke="#cbc1af"/>
+      </g>
+    </g>
+  </g>
+  <text x="170" y="76" font-size="32" font-family="'Arial Black','Poppins',sans-serif" fill="#1a8c3d" letter-spacing="2">SIGASIRA AMAGARA LTD</text>
+  <text x="170" y="110" font-size="20" font-family="'Times New Roman','Georgia',serif" font-style="italic" fill="#257c61">Your Health, Our Concern</text>
+</svg>

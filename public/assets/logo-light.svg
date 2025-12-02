@@ -1,0 +1,10 @@
+<svg width="220" height="80" viewBox="0 0 220 80" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sigasira Amagara logo placeholder">
+  <rect width="220" height="80" rx="18" fill="#ffffff"/>
+  <path d="M25 15 C40 15 48 32 48 40 C48 48 40 65 25 65" fill="none" stroke="#f15a24" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="68" cy="40" r="18" fill="#f15a24" opacity="0.15"/>
+  <path d="M60 22 L76 22 L72 58 L56 58 Z" fill="#f6a559"/>
+  <path d="M68 14 L74 20 L68 26 L62 20 Z" fill="#0f9d58"/>
+  <text x="95" y="36" font-size="18" font-family="Segoe UI" font-weight="700" fill="#097644">SIGASIRA</text>
+  <text x="95" y="56" font-size="18" font-family="Segoe UI" font-weight="700" fill="#097644">AMAGARA LTD</text>
+  <text x="95" y="72" font-size="11" font-family="Segoe UI" fill="#4d6468">Your Health, Our Concern</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Natural juice placeholder">
+  <rect width="320" height="200" rx="24" fill="#fff4ec"/>
+  <path d="M150 40 L170 40 L185 60 V150 C185 162 175 170 162 170 C149 170 139 162 139 150 V60 Z" fill="#ffb27d" stroke="#f15a24" stroke-width="6"/>
+  <circle cx="160" cy="85" r="24" fill="#ffe3c7"/>
+  <text x="50%" y="185" text-anchor="middle" font-family="Segoe UI" font-weight="700" font-size="24" fill="#f15a24">Natural juices</text>
+</svg>

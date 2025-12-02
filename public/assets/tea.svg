@@ -1,0 +1,6 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Herbal tea placeholder">
+  <rect width="320" height="200" rx="24" fill="#eefcf7"/>
+  <path d="M110 70 H210 V140 C210 160 190 170 160 170 C130 170 110 160 110 140 Z" fill="#ffffff" stroke="#087f4c" stroke-width="6"/>
+  <path d="M210 90 H235 C245 90 252 100 252 110 C252 120 245 130 235 130 H210" fill="none" stroke="#f15a24" stroke-width="6"/>
+  <text x="50%" y="48" text-anchor="middle" font-family="Segoe UI" font-weight="700" font-size="26" fill="#087f4c">Herbal tea</text>
+</svg>
